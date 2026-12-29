@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", sans-serif; min-height: 100vh; padding: 25px; background: linear-gradient(135deg, aliceblue, lavender, mistyrose); color: darkslategray; }
+.app { display: flex; flex-wrap: wrap; max-width: 950px; margin: auto; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px lightsteelblue; }
+aside { flex: 1 1 200px; display: flex; flex-direction: column; gap: 10px; padding: 25px; background: royalblue; }
+h1 { color: white; margin-bottom: 15px; }
+main { flex: 4 1 450px; padding: 25px; }
+
+button { padding: 10px 16px; border: none; border-radius: 10px; background: royalblue; color: white; cursor: pointer; }
+button:hover { background: mediumslateblue; }
+aside button { text-align: left; }
+aside .active { background: white; color: royalblue; }
+
+.stats { display: flex; flex-wrap: wrap; gap: 12px; }
+.stats div { flex: 1; min-width: 90px; padding: 15px; border-radius: 14px; background: aliceblue; text-align: center; }
+.stats b { display: block; font-size: 2rem; color: royalblue; }
+progress { width: 100%; margin: 18px 0; accent-color: mediumseagreen; }
+
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, select { padding: 11px; border: 1px solid lightsteelblue; border-radius: 10px; }
+#input { flex: 1; min-width: 180px; }
+#search { width: 100%; margin: 14px 0; }
+
+ul { list-style: none; margin-bottom: 15px; }
+li { display: flex; align-items: center; gap: 10px; padding: 13px; margin-bottom: 10px; background: ghostwhite; border-left: 6px solid orange; border-radius: 10px; cursor: grab; transition: 0.2s; }
+li:hover { transform: translateX(5px); box-shadow: 0 4px 12px lavender; }
+li.High { border-left-color: tomato; }
+li.Low { border-left-color: mediumseagreen; }
+li span { flex: 1; word-break: break-word; }
+li small { color: gray; }
+li.late small { color: crimson; font-weight: bold; }
+li.done span { text-decoration: line-through; color: gray; }
+#list:empty::after { content: "No tasks here "; color: gray; }
+
+#toast { position: fixed; bottom: 20px; right: 20px; display: flex; align-items: center; gap: 15px; padding: 12px 18px; border-radius: 12px; background: darkslategray; color: white; }
+#toast[hidden] { display: none; }
+body, button, input, select { font-family: "Poppins", sans-serif; }
